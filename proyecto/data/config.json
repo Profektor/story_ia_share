@@ -1,0 +1,24 @@
+{
+    "perfil_activo": "1eso",
+    "idioma": "es",
+    "pin": "1234",
+    "mensaje_bienvenida": "Ya estoy lista para generar historias",
+    "mensaje_sin_frases": "Se han agotado las combinaciones para esta sesion. Reinicia el dispositivo.",
+    "voz_activada": false,
+    "impresora_activada": true,
+    "portal": {
+        "puerto": 5000
+    },
+    "boton": {
+        "pin_gpio": 17,
+        "tiempo_pulsacion_larga": 2
+    },
+    "led": {
+        "pin_gpio": 23
+    },
+    "impresora": {
+        "puerto": "/dev/serial0",
+        "baudrate": 9600,
+        "codificacion": "ascii"
+    }
+}

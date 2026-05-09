@@ -1,0 +1,21 @@
+[Unit]
+Description=Generador de Historias
+# Esperamos a que el sistema esté completamente listo antes de arrancar
+After=multi-user.target
+
+[Service]
+# Usuario con el que corre el script (ajustar si es necesario)
+User=pi
+# Ruta absoluta al proyecto en la Raspberry Pi
+WorkingDirectory=/home/pi/proyecto
+# Comando para ejecutar el programa
+ExecStart=/usr/bin/python3 /home/pi/proyecto/main.py
+# Si el programa falla, reiniciar automáticamente tras 5 segundos
+Restart=on-failure
+RestartSec=5
+# Guardar los mensajes de log (visibles con: journalctl -u historias.service)
+StandardOutput=journal
+StandardError=journal
+
+[Install]
+WantedBy=multi-user.target
